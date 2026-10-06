@@ -1,4 +1,4 @@
-# Steps to Create and Commit a News Page
+# Steps to Create and Commit a News Page to the ACH website
 
 The following steps will help you create a **news post** and publish it on the ACH website.
 
@@ -40,10 +40,6 @@ In the example below, I changed the placeholder date `YYYY-MM-DD` from the examp
 <kbd>
 <img width="928" height="676" alt="local-server-check" src="https://github.com/user-attachments/assets/ae12de7e-1c5d-47a2-aeac-f571486e6351"/>
 </kbd>
-<br><span><i>Figure 3. A screenshot of a News Post example locally deployed for testing.</i></span>
+<br><span><i>Figure 3. A screenshot of a news post example locally deployed for testing.</i></span>
 </p>
 <br>
-
-
-
-
