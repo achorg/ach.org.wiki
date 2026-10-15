@@ -1,4 +1,3 @@
-# Steps to Insert Images in a Markdown File
 This guide will help you add images to a Markdown file within `ach.org/`. 
 
 > [!Note]
