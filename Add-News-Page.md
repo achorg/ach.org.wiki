@@ -1,4 +1,4 @@
-# Steps to Create and Commit a News Page to the ACH website
+# Steps to Create a News Post for the ACH website
 
 The following steps will help you create a **news post** and publish it on the ACH website.
 
@@ -6,7 +6,7 @@ The following steps will help you create a **news post** and publish it on the A
 > These instructions assume you have a cloned copy of the `ach.org` GitHub repository open in your code editor of choice.
 
 ## File Structure
-In the `ach.org` repo **news posts** live under the `pages/` folder. Inside `pages/`, there is a series of folders named according to the number of the month when a **news post(s)** was published. For example, all posts published in October 2026 will live inside `10/`. 
+In the `ach.org` repo **news posts** live under the `pages/` folder. Inside `pages/`, **news posts** are added inside their corresponding year and month folder. For example, a *post* with date 2026-10-26 will live in `10/` found under `2026/`. All posts for October of 2026 will share the same file location.
 
 <br>
 <p align="center">
