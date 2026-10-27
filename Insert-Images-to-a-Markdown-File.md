@@ -9,7 +9,7 @@ Images for the ACH website live under the `src/images` folder. Here's a map of t
 ```
 src/
 └── images/
-    ├── ac-wp-images/
+    ├── ach-wp-images/
     ├── news/
     │   └── 10-26/
     └── officers/
@@ -32,7 +32,7 @@ For images inside the `src/images/` directory:
 ```
 For images from external sites, use a URL instead of a relative file path:
 ```
-![Alt text here](https:/example-adress.com/image0000.jpg
+![Alt text here](https://example-adress.com/image0000.jpg)
 ```
 
 Please don't forget to add alt text for all your images. This should be a brief description of the image's content, for example, "An images of a tabby cat sleeping." 
