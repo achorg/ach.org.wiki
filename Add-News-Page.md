@@ -26,6 +26,10 @@ The easiest and most accurate way to create a new page is to copy and paste a Ma
 > [!Warning]
 > Including frontmatter and following the established structure is vital for the site generator to generate the post's HTML file correctly. Do not stray from established syntax.
 
+> [!Caution]
+> Use `***` instead of `---` whenever you want to insert horizontal lines in your posts. Using `---` will indicate 11ty that all the text above those three dashes is part of the file's excerpt feature, and the content will be included in the HTML's head element without any styling. 
+
+
 ## Preparing to Commit
 Before committing your **news post** to the `ach.org/` repository, don't forget to test the site locally with your changes. This testing step is essential for troubleshooting. You can see a post preview and confirm the text, images, and any externals display as expected before going live.   
 
