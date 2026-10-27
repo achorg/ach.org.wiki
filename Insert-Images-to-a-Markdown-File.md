@@ -4,7 +4,7 @@ This guide will help you add images to a Markdown file within `ach.org/`.
 > These instructions assume you have a cloned copy of the `ach.org` GitHub repository open in your code editor of choice.
 
 
-## Uploading Your Own Images
+## Uploading Image Files
 Images for the ACH website live under the `src/images` folder. Here's a map of the directories where images live on the site: 
 
 ```
@@ -24,7 +24,7 @@ src/
 Add your image files to whichever directory best fits your content's context. If you're writing a **News Page** for a month that doesn't have a folder yet, create a folder following the established naming pattern and add your images there. 
 
 
-## Markdown Syntax 
+## Adding Images with Markdown Syntax
 Inserting an image file in your Markdown file can be done in one step after uploading it. In a line of your choice, use the following syntax:
 
 For images inside the `src/images/` directory:
@@ -42,7 +42,7 @@ For more examples, see Lisa Tagliaferri's [guide to images in Eleventy Markdown]
 <br><br>
 
 
-## Images with captions and HTML/Markdown conflicts
+## Adding Captions with HTML Syntax
 Adding captions to an image will require using HTML tags instead of Markdown markup: 
 ```
 <figure>
