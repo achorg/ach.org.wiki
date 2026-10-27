@@ -1,5 +1,3 @@
-# Steps to Create a News Post for the ACH website
-
 The following steps will help you create a **news post** and publish it on the ACH website.
 
 > [!Note]
